@@ -1,6 +1,6 @@
 cask "sandtable" do
-  version "1.7.0"
-  sha256 "e9c0a7b91ff3b23290a5888675a2b2bd4d0a68a15e12b45d4970935602e55861"
+  version "1.7.1"
+  sha256 "7e5c2f525c10b8abcd5a889ffb1dcfda061cff4b1294505a1131bd1c0f02b0f4"
 
   url "https://github.com/ashmanto/sandtable/releases/download/v#{version}/Sandtable-#{version}-arm64.dmg"
   name "Sandtable"
